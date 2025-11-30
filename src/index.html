@@ -1,18 +1,51 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
-    <link rel="stylesheet" href="/src/assets/styles/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <link rel="stylesheet" href="assets/styles/style.css">
 </head>
 <body>
-<div class="test" style="color: blue">
-    test
-</div>
+    <header>
+        <img src="assets/img/logo.jpg" alt="Логотип" width="100">
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<script src="index.js"></script>
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <a href="index.html">Главная</a> / <span>Текущая страница</span>
+    </div>
+
+    <main>
+        <h1 class="main-heading">Добро пожаловать на сайт</h1>
+        <p class="text-paragraph">Это пример текста для главной страницы нашего веб-сайта.</p>
+        
+        <h3 class="section-heading">Наши услуги</h3>
+        <h4 class="sub-heading">Предлагаем качественные веб-решения</h4>
+        <p class="text-paragraph">Мы создаем современные и функциональные сайты для бизнеса.</p>
+        
+        <h3 class="section-heading">О компании</h3>
+        <p class="text-paragraph">Мы работаем на рынке более пяти лет.</p>
+        
+        <hr>
+    </main>
+
+    <footer>
+        <h3 class="section-heading">Свяжитесь с нами</h3>
+        <p class="text-paragraph">Мы всегда готовы помочь вам.</p>
+        <hr>
+        <ul>
+            <li class="text-paragraph">Наши контакты ниже</li>
+            <li class="text-paragraph">Телефон: +7 (992) 302-67-01</li>
+            <li class="text-paragraph">Email: info@example.com</li>
+        </ul>
+        <p class="text-paragraph">Все права защищены</p>
+    </footer>
 </body>
 </html>
