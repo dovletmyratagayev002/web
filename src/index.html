@@ -7,45 +7,63 @@
     <link rel="stylesheet" href="assets/styles/style.css">
 </head>
 <body>
-    <header>
-        <img src="assets/img/logo.jpg" alt="Логотип" width="100">
-        <nav>
-            <ul>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="contacts.html">Контакты</a></li>
+    <header class="header">
+        <div class="header__logo">
+            <img src="assets/img/logo.jpg" alt="Логотип" width="100">
+        </div>
+        <nav class="header__nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="index.html">Главная</a></li>
+                <li class="nav__item"><a href="contacts.html">Контакты</a></li>
             </ul>
         </nav>
     </header>
+    <hr>
 
-    <!-- Хлебные крошки -->
-    <div class="breadcrumbs">
+    <section class="breadcrumbs">
         <a href="index.html">Главная</a> / <span>Текущая страница</span>
-    </div>
+    </section>
+    <hr>
 
-    <main>
-        <h1 class="main-heading">Добро пожаловать на сайт</h1>
-        <p class="text-paragraph">Это пример текста для главной страницы нашего веб-сайта.</p>
-        
-        <h3 class="section-heading">Наши услуги</h3>
-        <h4 class="sub-heading">Предлагаем качественные веб-решения</h4>
-        <p class="text-paragraph">Мы создаем современные и функциональные сайты для бизнеса.</p>
-        
-        <h3 class="section-heading">О компании</h3>
-        <p class="text-paragraph">Мы работаем на рынке более пяти лет.</p>
-        
+    <main class="main">
+        <section class="hero">
+            <h1 class="hero__title main-heading">Добро пожаловать на сайт</h1>
+            <p class="hero__text text-paragraph">Это пример текста для главной страницы нашего веб-сайта.</p>
+        </section>
+        <hr>
+
+        <section class="services">
+            <h2 class="services__title section-heading">Наши услуги</h2>
+            <article class="service">
+                <h3 class="service__subtitle sub-heading">Предлагаем качественные веб-решения</h3>
+                <p class="service__description text-paragraph">Мы создаем современные и функциональные сайты для бизнеса.</p>
+            </article>
+        </section>
+        <hr>
+
+        <section class="about">
+            <h2 class="about__title section-heading">О компании</h2>
+            <article class="about-content">
+                <p class="about__text text-paragraph">Мы работаем на рынке более пяти лет.</p>
+            </article>
+        </section>
         <hr>
     </main>
 
-    <footer>
-        <h3 class="section-heading">Свяжитесь с нами</h3>
-        <p class="text-paragraph">Мы всегда готовы помочь вам.</p>
-        <hr>
-        <ul>
-            <li class="text-paragraph">Наши контакты ниже</li>
-            <li class="text-paragraph">Телефон: +7 (992) 302-67-01</li>
-            <li class="text-paragraph">Email: info@example.com</li>
-        </ul>
-        <p class="text-paragraph">Все права защищены</p>
+    <footer class="footer">
+        <section class="footer-contacts">
+            <h3 class="footer__title section-heading">Свяжитесь с нами</h3>
+            <p class="footer__text text-paragraph">Мы всегда готовы помочь вам.</p>
+            <hr>
+            <ul class="footer__list">
+                <li class="footer__item text-paragraph">Наши контакты ниже</li>
+                <li class="footer__item text-paragraph">Телефон: +7 (992) 302-67-01</li>
+                <li class="footer__item text-paragraph">Email: info@example.com</li>
+            </ul>
+        </section>
+        <section class="footer-copyright">
+            <p class="copyright__text text-paragraph">Все права защищены</p>
+        </section>
     </footer>
 </body>
 </html>

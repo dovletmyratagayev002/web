@@ -7,66 +7,97 @@
     <link rel="stylesheet" href="assets/styles/style.css">
 </head>
 <body>
-    <header>
-        <img src="assets/img/logo.jpg" alt="Логотип" width="100">
-        <nav>
-            <ul>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="contacts.html">Контакты</a></li>
+    <header class="header">
+        <div class="header__logo">
+            <img src="assets/img/logo.jpg" alt="Логотип" width="100">
+        </div>
+        <nav class="header__nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="index.html">Главная</a></li>
+                <li class="nav__item"><a href="contacts.html">Контакты</a></li>
             </ul>
         </nav>
     </header>
+    <hr>
 
-    <div class="breadcrumbs">
+    <section class="breadcrumbs">
         <a href="index.html">Главная</a> / <span>Контакты</span>
-    </div>
+    </section>
+    <hr>
 
-    <main>
-        <h2 class="contact-heading">Contact Us</h2>
-        <p class="text-paragraph">Свяжитесь с нами</p>
-        
-        <img src="assets/img/contact-image.jpg" alt="Контакты" width="350">
-        
-        <h4 class="sub-heading">Address</h4>
-        <p class="text-paragraph">Тюмень, ул. Республики 9</p>
-        
-        <h4 class="sub-heading">Phone</h4>
-        <ul>
-            <li class="text-paragraph">+7 (992) 302-67-01</li>
-            <li class="text-paragraph">+7 (980) 929-08-24</li>
-        </ul>
-        
-        <h4 class="sub-heading">Online service</h4>
-        <ul>
-            <li class="text-paragraph"><a href="https://www.example.com">www.example.com</a></li>
-            <li class="text-paragraph"><a href="mailto:info@example.com">info@example.com</a></li>
-        </ul>
-        
-        <h4 class="sub-heading">Send us message</h4>
-        <form class="contact-form">
-            <label class="text-paragraph">Full Name</label><br>
-            <input type="text" class="form-input" placeholder="Ваше имя"><br><br>
+    <main class="main">
+        <section class="contact-header">
+            <h1 class="contact-header__title contact-heading">Contact Us</h1>
+            <p class="contact-header__text text-paragraph">Свяжитесь с нами</p>
+            <img src="assets/img/contact-image.jpg" alt="Контакты" width="350" class="contact-header__image">
+        </section>
+        <hr>
+
+        <section class="contact-info">
+            <article class="contact-address">
+                <h2 class="contact-address__title sub-heading">Address</h2>
+                <p class="contact-address__text text-paragraph">Тюмень, ул. Республики 9</p>
+            </article>
             
-            <label class="text-paragraph">Email</label><br>
-            <input type="email" class="form-input" placeholder="your@email.com"><br><br>
+            <article class="contact-phones">
+                <h2 class="contact-phones__title sub-heading">Phone</h2>
+                <ul class="contact-phones__list">
+                    <li class="contact-phones__item text-paragraph">+7 (992) 302-67-01</li>
+                    <li class="contact-phones__item text-paragraph">+7 (980) 929-08-24</li>
+                </ul>
+            </article>
             
-            <label class="text-paragraph">Message</label><br>
-            <textarea class="form-input" placeholder="Ваше сообщение"></textarea><br><br>
-            
-            <button type="submit" class="submit-button">Submit</button>
-        </form>
+            <article class="online-services">
+                <h2 class="online-services__title sub-heading">Online service</h2>
+                <ul class="online-services__list">
+                    <li class="online-services__item text-paragraph">
+                        <a href="https://www.example.com">www.example.com</a>
+                    </li>
+                    <li class="online-services__item text-paragraph">
+                        <a href="mailto:info@example.com">info@example.com</a>
+                    </li>
+                </ul>
+            </article>
+        </section>
+        <hr>
+
+        <section class="contact-form-section">
+            <h2 class="contact-form-section__title sub-heading">Send us message</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label class="form-label text-paragraph">Full Name</label>
+                    <input type="text" class="form-input" placeholder="Ваше имя">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label text-paragraph">Email</label>
+                    <input type="email" class="form-input" placeholder="your@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label text-paragraph">Message</label>
+                    <textarea class="form-input" placeholder="Ваше сообщение"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Submit</button>
+            </form>
+        </section>
     </main>
 
-    <footer>
-        <h3 class="section-heading">Свяжитесь с нами</h3>
-        <p class="text-paragraph">Мы всегда готовы помочь вам.</p>
-        <hr>
-        <ul>
-            <li class="text-paragraph">Наши контакты ниже</li>
-            <li class="text-paragraph">Телефон: +7 (992) 302-67-01</li>
-            <li class="text-paragraph">Email: info@example.com</li>
-        </ul>
-        <p class="text-paragraph">Все права защищены</p>
+    <footer class="footer">
+        <section class="footer-contacts">
+            <h3 class="footer__title section-heading">Свяжитесь с нами</h3>
+            <p class="footer__text text-paragraph">Мы всегда готовы помочь вам.</p>
+            <hr>
+            <ul class="footer__list">
+                <li class="footer__item text-paragraph">Наши контакты ниже</li>
+                <li class="footer__item text-paragraph">Телефон: +7 (992) 302-67-01</li>
+                <li class="footer__item text-paragraph">Email: info@example.com</li>
+            </ul>
+        </section>
+        <section class="footer-copyright">
+            <p class="copyright__text text-paragraph">Все права защищены</p>
+        </section>
     </footer>
 </body>
 </html>
