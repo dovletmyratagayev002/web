@@ -7,3 +7,75 @@
     font-family: 'Inter', sans-serif;
     font-weight: 500;
 }
+
+
+
+.d-none-mobile {
+    display: block !important;
+}
+
+@media (max-width: 767px) {
+    .d-none-mobile {
+        display: none !important;
+    }
+    
+    .d-block-mobile {
+        display: block !important;
+    }
+}
+
+.flex-column-mobile {
+    flex-direction: column !important;
+}
+
+@media (min-width: 768px) {
+    .flex-column-mobile {
+        flex-direction: row !important;
+    }
+}
+
+.grid-1-mobile {
+    grid-template-columns: 1fr !important;
+}
+
+@media (min-width: 768px) {
+    .grid-1-mobile {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+@media (min-width: 1200px) {
+    .grid-1-mobile {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+}
+
+.text-center-mobile {
+    text-align: center !important;
+}
+
+.mt-mobile-20 {
+    margin-top: 20px !important;
+}
+
+.mb-mobile-20 {
+    margin-bottom: 20px !important;
+}
+
+.w-100-mobile {
+    width: 100% !important;
+}
+
+.hide-on-mobile {
+    display: block !important;
+}
+
+@media (max-width: 767px) {
+    .hide-on-mobile {
+        display: none !important;
+    }
+    
+    .show-on-mobile {
+        display: block !important;
+    }
+}
