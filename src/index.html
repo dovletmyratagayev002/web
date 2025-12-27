@@ -6,64 +6,158 @@
     <title>Главная страница</title>
     <link rel="stylesheet" href="assets/styles/style.css">
 </head>
-<body>
-    <header class="header">
-        <div class="header__logo">
-            <img src="assets/img/logo.jpg" alt="Логотип" width="100">
+<body class="page">
+    <header class="header header--fixed">
+        <div class="container header__container">
+            <div class="header__logo">
+                <img src="assets/img/logo.png" alt="Логотип" width="120">
+            </div>
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link active">Главная</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+                    <li class="nav__item"><a href="#portfolio" class="nav__link">Портфолио</a></li>
+                </ul>
+            </nav>
+            <button class="header__contact-btn btn btn--primary">Связаться</button>
         </div>
-        <nav class="header__nav">
-            <ul class="nav__list">
-                <li class="nav__item"><a href="index.html">Главная</a></li>
-                <li class="nav__item"><a href="contacts.html">Контакты</a></li>
-            </ul>
-        </nav>
     </header>
-    <hr>
+
+    <section class="hero">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">Разработка мобильных приложений и веб-сервисов любой сложности</h1>
+                <p class="hero__text">
+                    Мы создаем мобильные приложения для iOS, Android, которые переносят ваш бизнес 
+                    на мобильные устройства ваших клиентов
+                </p>
+                <div class="hero__actions">
+                    <button class="btn btn--primary btn--large">Начать проект</button>
+                    <button class="btn btn--secondary btn--large">Смотреть работы</button>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="assets/img/hero-image.png" alt="Разработка приложений">
+            </div>
+        </div>
+    </section>
 
     <section class="breadcrumbs">
-        <a href="index.html">Главная</a> / <span>Текущая страница</span>
+        <div class="container">
+            <a href="index.html" class="breadcrumbs__link">Главная</a> / <span class="breadcrumbs__current">Текущая страница</span>
+        </div>
     </section>
-    <hr>
 
     <main class="main">
-        <section class="hero">
-            <h1 class="hero__title main-heading">Добро пожаловать на сайт</h1>
-            <p class="hero__text text-paragraph">Это пример текста для главной страницы нашего веб-сайта.</p>
+        <section id="services" class="services section">
+            <div class="container">
+                <h2 class="section__title">Наши услуги</h2>
+                <div class="services__grid">
+                    <article class="service-card">
+                        <div class="service-card__icon">📱</div>
+                        <h3 class="service-card__title">Мобильные приложения</h3>
+                        <p class="service-card__text">Разработка нативных и кроссплатформенных приложений</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card__icon">🌐</div>
+                        <h3 class="service-card__title">Веб-разработка</h3>
+                        <p class="service-card__text">Современные веб-приложения и сайты</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card__icon">⚙️</div>
+                        <h3 class="service-card__title">Backend</h3>
+                        <p class="service-card__text">Надежные серверные решения</p>
+                    </article>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section class="services">
-            <h2 class="services__title section-heading">Наши услуги</h2>
-            <article class="service">
-                <h3 class="service__subtitle sub-heading">Предлагаем качественные веб-решения</h3>
-                <p class="service__description text-paragraph">Мы создаем современные и функциональные сайты для бизнеса.</p>
-            </article>
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section__title">О компании</h2>
+                <div class="about__grid">
+                    <div class="about__content">
+                        <h3 class="about__subtitle">Более 5 лет на рынке</h3>
+                        <p class="about__text">
+                            Мы работаем на рынке IT-услуг более пяти лет, реализовали десятки успешных проектов 
+                            для клиентов из различных отраслей.
+                        </p>
+                    </div>
+                    <div class="about__image">
+                        <img src="assets/img/about-image.jpg" alt="О компании">
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section class="about">
-            <h2 class="about__title section-heading">О компании</h2>
-            <article class="about-content">
-                <p class="about__text text-paragraph">Мы работаем на рынке более пяти лет.</p>
-            </article>
+        <section class="contact-form-section section">
+            <div class="container">
+                <h2 class="section__title">Оставьте заявку</h2>
+                <div class="contact-form__wrapper">
+                    <form class="contact-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label class="form-label">Имя</label>
+                                <input type="text" class="form-input" placeholder="Ваше имя">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-input" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group form-group--full">
+                                <label class="form-label">Сообщение</label>
+                                <textarea class="form-input" placeholder="Ваше сообщение" rows="4"></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--large">Отправить</button>
+                    </form>
+                </div>
+            </div>
         </section>
-        <hr>
     </main>
 
     <footer class="footer">
-        <section class="footer-contacts">
-            <h3 class="footer__title section-heading">Свяжитесь с нами</h3>
-            <p class="footer__text text-paragraph">Мы всегда готовы помочь вам.</p>
-            <hr>
-            <ul class="footer__list">
-                <li class="footer__item text-paragraph">Наши контакты ниже</li>
-                <li class="footer__item text-paragraph">Телефон: +7 (992) 302-67-01</li>
-                <li class="footer__item text-paragraph">Email: info@example.com</li>
-            </ul>
-        </section>
-        <section class="footer-copyright">
-            <p class="copyright__text text-paragraph">Все права защищены</p>
-        </section>
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__section">
+                    <h3 class="footer__title">Свяжитесь с нами</h3>
+                    <p class="footer__text">Мы всегда готовы помочь вам с вашим проектом</p>
+                    <address class="footer__contacts">
+                        <p>📍 Тюмень, ул. Республики 9</p>
+                        <p>📞 +7 (992) 302-67-01</p>
+                        <p>✉️ info@example.com</p>
+                    </address>
+                </div>
+
+                <div class="footer__section">
+                    <h3 class="footer__title">Быстрые ссылки</h3>
+                    <nav class="footer__nav">
+                        <ul class="footer__nav-list">
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                            <li><a href="#services">Услуги</a></li>
+                            <li><a href="#about">О нас</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="footer__section">
+                    <h3 class="footer__title">Социальные сети</h3>
+                    <div class="footer__social">
+                        <a href="#" class="social-link">Telegram</a>
+                        <a href="#" class="social-link">VK</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <hr class="footer__divider">
+                <p class="footer__copyright">© 2024 Все права защищены</p>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
