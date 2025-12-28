@@ -1,0 +1,57 @@
+@import 'variables';
+@import 'mixins';
+
+.services {
+    &__grid {
+        @include grid(3, $spacing-lg);
+        
+        @include max-width($breakpoint-desktop - 1) {
+            @include grid(2, $spacing-md);
+        }
+        
+        @include mobile {
+            @include grid(1, $spacing-md);
+        }
+    }
+}
+
+.service-card {
+    background: $white;
+    padding: $spacing-lg;
+    border-radius: $border-radius-lg;
+    box-shadow: $shadow-lg;
+    transition: transform 0.3s;
+    text-align: center;
+    
+    &:hover {
+        transform: translateY(-10px);
+    }
+    
+    &__icon {
+        font-size: 40px;
+        margin-bottom: $spacing-md;
+        
+        @include max-width(575px) {
+            font-size: 32px;
+        }
+    }
+    
+    &__title {
+        font-size: 24px;
+        color: $text-color;
+        margin-bottom: $spacing-sm;
+        
+        @include max-width(575px) {
+            font-size: 20px;
+        }
+    }
+    
+    &__text {
+        color: #666;
+        line-height: 1.6;
+    }
+    
+    @include mobile {
+        padding: $spacing-md;
+    }
+}

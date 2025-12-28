@@ -1,0 +1,217 @@
+@import 'variables';
+@import 'mixins';
+@import 'animations';
+@import 'base';
+@import 'header';
+@import 'hero';
+@import 'services';
+@import 'footer';
+
+
+.text-paragraph {
+    font-size: 16px;
+    line-height: 26px;
+    color: $text-color;
+}
+
+.main-heading {
+    font-size: 64px;
+    color: $text-color;
+}
+
+.contact-heading {
+    font-weight: $font-weight-medium;
+    font-size: 44px;
+    text-align: center;
+}
+
+.sub-heading {
+    font-size: 20px;
+    line-height: 30px;
+    color: $text-color;
+}
+
+.form-input {
+    border: 1px solid $border-color;
+    border-radius: $border-radius-sm;
+    opacity: 0.4;
+    padding: $spacing-xs;
+    width: 100%;
+    font-family: $font-family;
+}
+
+.submit-button {
+    @include button($primary-color, $white);
+    box-shadow: $shadow-button;
+    border-radius: $border-radius-sm;
+    font-weight: $font-weight-medium;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    text-transform: uppercase;
+    padding: $spacing-sm $spacing-lg;
+    
+    &:hover {
+        background: darken($primary-color, 10%);
+    }
+}
+
+.breadcrumbs {
+    font-size: 14px;
+    color: $text-color;
+    margin-bottom: $spacing-md;
+    font-family: $font-family;
+    padding: $spacing-md 0;
+    background: $light-color;
+    margin-top: $spacing-md;
+    
+    a {
+        color: $primary-color;
+        text-decoration: none;
+        
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+    
+    span {
+        color: $text-color;
+    }
+    
+    @include max-width(575px) {
+        font-size: 12px;
+        padding: $spacing-sm 0;
+        margin-top: 60px;
+    }
+}
+
+body:not(.contacts-page) .breadcrumbs {
+    display: none;
+}
+
+.about {
+    &__grid {
+        @include grid(2, $spacing-xxl);
+        align-items: center;
+        
+        @include mobile {
+            @include grid(1, $spacing-lg);
+        }
+    }
+    
+    &__image {
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: $border-radius-lg;
+        }
+    }
+}
+
+.contact-form {
+    background-image: url('../../img/contact-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: $spacing-xl;
+    border-radius: $border-radius-sm;
+}
+
+.contact-grid {
+    @include grid(2, $spacing-xxl);
+    
+    @include mobile {
+        @include grid(1, $spacing-lg);
+    }
+}
+
+.contact-card {
+    background: $white;
+    padding: $spacing-md;
+    border-radius: $border-radius-md;
+    margin-bottom: $spacing-md;
+    box-shadow: $shadow-md;
+    
+    &__title {
+        color: $text-color;
+        margin-bottom: $spacing-sm;
+        font-size: 20px;
+    }
+    
+    &__list {
+        list-style: none;
+        
+        li {
+            margin-bottom: $spacing-xs;
+            color: $text-color;
+        }
+        
+        a {
+            color: $primary-color;
+            text-decoration: none;
+            
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+.form-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    background: $white;
+    padding: $spacing-xl;
+    border-radius: $border-radius-lg;
+    box-shadow: $shadow-lg;
+    
+    @include mobile {
+        padding: $spacing-md;
+    }
+}
+
+.form-grid {
+    @include grid(2, $spacing-md);
+    
+    @include mobile {
+        @include grid(1, $spacing-md);
+    }
+    
+    .form-group--full {
+        grid-column: 1 / -1;
+    }
+}
+
+.form-actions {
+    text-align: center;
+    margin-top: $spacing-lg;
+}
+
+.d-none-mobile {
+    @include mobile {
+        display: none !important;
+    }
+}
+
+.text-center-mobile {
+    @include mobile {
+        text-align: center !important;
+    }
+}
+
+@media (hover: none) {
+    .btn:hover {
+        transform: none;
+    }
+    
+    .service-card:hover {
+        transform: none;
+    }
+    
+    .nav__link:hover {
+        color: inherit;
+    }
+    
+    .nav__link.active:hover {
+        color: $primary-color;
+    }
+}

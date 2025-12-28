@@ -1,0 +1,109 @@
+@import 'variables';
+@import 'mixins';
+
+.footer {
+    background: $secondary-color;
+    color: $white;
+    padding: $spacing-xxl 0 $spacing-md;
+    margin-top: auto;
+    
+    &__grid {
+        @include grid(3, $spacing-xl);
+        
+        @include max-width($breakpoint-desktop - 1) {
+            @include grid(2, $spacing-lg);
+        }
+        
+        @include mobile {
+            @include grid(1, $spacing-lg);
+            text-align: center;
+        }
+    }
+    
+    &__title {
+        font-size: 20px;
+        margin-bottom: $spacing-md;
+        color: $white;
+        
+        @include max-width(575px) {
+            font-size: 18px;
+        }
+    }
+    
+    &__text {
+        color: $text-light;
+        margin-bottom: $spacing-sm;
+        
+        @include max-width(575px) {
+            font-size: 14px;
+        }
+    }
+    
+    &__contacts {
+        p {
+            margin-bottom: $spacing-xs;
+            color: $text-light;
+            
+            @include max-width(575px) {
+                font-size: 14px;
+            }
+        }
+    }
+    
+    &__nav-list {
+        list-style: none;
+        
+        li {
+            margin-bottom: $spacing-xs;
+        }
+        
+        a {
+            color: $text-light;
+            text-decoration: none;
+            transition: color 0.3s;
+            
+            &:hover {
+                color: $white;
+            }
+        }
+    }
+    
+    &__social {
+        @include mobile {
+            @include flex(row, center, center);
+            gap: $spacing-sm;
+        }
+    }
+    
+    .social-link {
+        display: inline-block;
+        margin-right: $spacing-sm;
+        color: $text-light;
+        text-decoration: none;
+        
+        &:hover {
+            color: $white;
+        }
+        
+        @include mobile {
+            margin-right: 0;
+        }
+    }
+    
+    &__divider {
+        border: none;
+        height: 1px;
+        background: rgba($white, 0.2);
+        margin: $spacing-xl 0 $spacing-md;
+    }
+    
+    &__copyright {
+        text-align: center;
+        color: rgba($white, 0.6);
+        padding-bottom: $spacing-md;
+    }
+    
+    @include mobile {
+        padding: $spacing-xl 0 $spacing-md;
+    }
+}

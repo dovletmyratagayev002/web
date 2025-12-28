@@ -1,0 +1,13 @@
+{
+  "name": "web-technologies-2024",
+  "version": "1.0.0",
+  "description": "Лабораторные работы по веб-технологиям",
+  "main": "index.js",
+  "scripts": {
+    "scss:build": "sass src/assets/styles/scss/main.scss src/assets/styles/css/style.css --style compressed",
+    "scss:watch": "sass --watch src/assets/styles/scss:src/assets/styles/css"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}

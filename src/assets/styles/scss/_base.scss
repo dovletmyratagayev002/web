@@ -1,0 +1,92 @@
+@import 'variables';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: $font-family;
+}
+
+.container {
+    max-width: $breakpoint-desktop;
+    margin: 0 auto;
+    padding: 0 $spacing-md;
+    
+    @include max-width($breakpoint-desktop - 1) {
+        max-width: 960px;
+        padding: 0 $spacing-sm;
+    }
+    
+    @include mobile {
+        padding: 0 12px;
+    }
+    
+    @include max-width(575px) {
+        padding: 0 10px;
+    }
+}
+
+.section {
+    padding: $spacing-section 0;
+    
+    @include max-width($breakpoint-desktop - 1) {
+        padding: $spacing-xl 0;
+    }
+    
+    @include mobile {
+        padding: $spacing-xxl 0 $spacing-xl;
+    }
+}
+
+.section__title {
+    font-size: 36px;
+    text-align: center;
+    color: $text-color;
+    margin-bottom: 50px;
+    
+    @include mobile {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+    
+    @include max-width(575px) {
+        font-size: 24px;
+    }
+}
+
+.btn {
+    @include button;
+    
+    &--primary {
+        @include button($primary-color, $white);
+        
+        &:hover {
+            background: darken($primary-color, 10%);
+            box-shadow: 0 5px 15px rgba($primary-color, 0.3);
+        }
+    }
+    
+    &--secondary {
+        @include button(transparent, $primary-color, 2px solid $primary-color);
+        
+        &:hover {
+            background: rgba($primary-color, 0.1);
+        }
+    }
+    
+    &--large {
+        padding: $spacing-sm $spacing-lg;
+        font-size: 18px;
+        
+        @include mobile {
+            width: 100%;
+            max-width: 300px;
+        }
+    }
+}

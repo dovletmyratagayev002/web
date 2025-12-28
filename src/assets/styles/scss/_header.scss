@@ -1,0 +1,137 @@
+@import 'variables';
+@import 'mixins';
+
+.header {
+    &--fixed {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        background: $white;
+        box-shadow: $shadow-sm;
+    }
+    
+    &__container {
+        @include flex(row, space-between, center);
+        padding: $spacing-sm $spacing-md;
+        min-height: 80px;
+        
+        @include mobile {
+            flex-direction: row;
+            justify-content: space-between;
+            gap: $spacing-sm;
+            padding: $spacing-xs $spacing-sm;
+        }
+        
+        @include max-width(575px) {
+            padding: $spacing-xs;
+            min-height: 60px;
+        }
+    }
+    
+    &__logo {
+        img {
+            max-width: 100%;
+            height: auto;
+            
+            @include max-width(575px) {
+                width: 100px;
+            }
+        }
+    }
+    
+    &__contact-btn {
+        &.d-none-mobile {
+            @include mobile {
+                display: none;
+            }
+        }
+    }
+}
+
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: $spacing-xs;
+    z-index: 1001;
+    
+    span {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background: $secondary-color;
+        margin: 5px 0;
+        transition: 0.3s;
+    }
+    
+    &.active {
+        span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+        
+        span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+    }
+    
+    @include mobile {
+        display: block;
+    }
+}
+
+.header__nav {
+    @include mobile {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 300px;
+        height: 100vh;
+        background: $white;
+        transition: 0.5s;
+        padding: 100px $spacing-md $spacing-md;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        
+        &.active {
+            right: 0;
+        }
+    }
+}
+
+.nav {
+    &__list {
+        @include flex(row, center, center);
+        list-style: none;
+        gap: $spacing-lg;
+        
+        @include mobile {
+            flex-direction: column;
+            gap: $spacing-md;
+            align-items: center;
+        }
+    }
+    
+    &__link {
+        text-decoration: none;
+        color: $secondary-color;
+        font-weight: $font-weight-medium;
+        transition: color 0.3s;
+        
+        &:hover,
+        &.active {
+            color: $primary-color;
+        }
+        
+        @include mobile {
+            font-size: 18px;
+        }
+    }
+}

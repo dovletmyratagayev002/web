@@ -1,0 +1,51 @@
+@mixin mobile {
+    @media (max-width: #{$breakpoint-tablet - 1}) {
+        @content;
+    }
+}
+
+@mixin tablet {
+    @media (min-width: $breakpoint-tablet) and (max-width: #{$breakpoint-desktop - 1}) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (min-width: $breakpoint-desktop) {
+        @content;
+    }
+}
+
+@mixin max-width($width) {
+    @media (max-width: $width) {
+        @content;
+    }
+}
+
+@mixin flex($direction: row, $justify: flex-start, $align: stretch, $wrap: nowrap) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justify;
+    align-items: $align;
+    flex-wrap: $wrap;
+}
+
+@mixin grid($columns: 1, $gap: 20px) {
+    display: grid;
+    grid-template-columns: repeat($columns, 1fr);
+    gap: $gap;
+}
+
+@mixin button($bg-color: $primary-color, $text-color: $white, $border: none) {
+    padding: $spacing-sm $spacing-md;
+    border-radius: $border-radius-sm;
+    border: $border;
+    font-family: $font-family;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    background: $bg-color;
+    color: $text-color;
+}

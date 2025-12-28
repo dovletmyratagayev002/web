@@ -1,0 +1,23 @@
+@keyframes floatUp {
+    0% {
+        transform: rotate(-15deg) translate(0, 0);
+    }
+    50% {
+        transform: rotate(-15deg) translate(0, -500px);
+    }
+    100% {
+        transform: rotate(-15deg) translate(0, -0px);
+    }
+}
+
+@keyframes floatDown {
+    0% {
+        transform: rotate(-15deg) translate(0, 0);
+    }
+    50% {
+        transform: rotate(-15deg) translate(0, 500px);
+    }
+    100% {
+        transform: rotate(-15deg) translate(0, -0px);
+    }
+}
