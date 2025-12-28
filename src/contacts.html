@@ -62,10 +62,32 @@
                             </ul>
                         </article>
                     </div>
-
-                    <div class="contact-image">
-                        <img src="assets/img/map-placeholder.jpg" alt="Карта" width="400">
-                    </div>
+                        <div class="contact-image">
+                            <h3>📍 Мы на карте</h3>
+                            
+                            <!-- Вариант 1: Простой iframe -->
+                            <iframe 
+                                src="https://yandex.ru/map-widget/v1/?ll=65.529872%2C57.158975&z=17&pt=65.529872,57.158975,pm2orgl&l=map" 
+                                allowfullscreen="true"
+                                title="Тюмень, улица Республики, 9">
+                            </iframe>
+                            
+                            <!-- Вариант 2: Адаптивный контейнер (раскомментировать если нужно) -->
+                            <!--
+                            <div class="map-responsive">
+                                <iframe 
+                                    src="https://yandex.ru/map-widget/v1/?ll=65.529872%2C57.158975&z=17&pt=65.529872,57.158975,pm2orgl&l=map" 
+                                    allowfullscreen="true"
+                                    title="Тюмень, улица Республики, 9">
+                                </iframe>
+                            </div>
+                            -->
+                            
+                            <div class="map-caption">
+                                <p><strong>📍 Адрес:</strong> Тюмень, ул. Республики, 9</p>
+                                <p>Нажмите на карту для навигации и просмотра улиц</p>
+                            </div>
+                        </div>
                 </div>
             </div>
         </section>
